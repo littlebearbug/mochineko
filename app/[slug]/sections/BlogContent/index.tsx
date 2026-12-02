@@ -147,6 +147,12 @@ const BlogContent = ({ content }: { content: string }) => {
       );
     },
 
+    table: ({ node: _node, children, ...props }) => (
+      <div className="blog_table_wrapper">
+        <table {...props}>{children}</table>
+      </div>
+    ),
+
     h2: (props) => {
       const { node, ...rest } = props;
       if (!rest.id) {

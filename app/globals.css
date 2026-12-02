@@ -117,8 +117,12 @@
       @apply px-1 py-0.5 mx-0.5 text-gray-600 font-semibold not-italic text-[inherit] bg-gray-200/50 rounded-[4px] dark:bg-gray-800/50;
     }
 
+    .blog_table_wrapper {
+      @apply my-10 w-full overflow-x-auto overscroll-x-contain;
+    }
+
     table {
-      @apply w-full my-10 text-[15px] leading-relaxed border-separate border-spacing-0 border border-gray-200 dark:border-gray-700 rounded-[4px] overflow-hidden;
+      @apply w-full my-0 text-[15px] leading-relaxed border-separate border-spacing-0 border border-gray-200 dark:border-gray-700 rounded-[4px] overflow-hidden;
 
       thead {
         @apply bg-gray-50 dark:bg-gray-800/50;
